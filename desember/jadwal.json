@@ -91,13 +91,19 @@
   },
   {
     "tanggal": "2026-12-18",
-    "jenis": "image",
+    "jenis": "carousel",
     "image_urls": [
-      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-01.jpg"
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-01.jpg",
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-02.jpg",
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-03.jpg",
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-04.jpg",
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-05.jpg",
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-06.jpg",
+      "https://raw.githubusercontent.com/ortusgit/media/main/desember/18des-07.jpg"
     ],
-    "caption": "WLA Template dari ORTUS sudah bisa diunduh.\n\nMenghitung beban kerja dan kebutuhan SDM (FTE) sering terhenti di langkah paling awal: mulai dari mana, dan dengan susunan seperti apa. Template ini kami siapkan agar Anda bisa memulainya dengan lebih terstruktur.\n\nYang Anda dapat:\n- Struktur perhitungan beban kerja dan FTE yang mudah diikuti\n- Panduan singkat cara menggunakannya\n- Gratis untuk praktisi dan organisasi\n\nCara mengunduh: buka link di bio, isi data singkat, lalu unduh.\n\nSambil mencoba, Anda bisa membaca ulang dua rumus dasarnya di carousel 11 Desember. Simpan postingan ini, dan bagikan ke rekan HR yang sedang menyusun perhitungan beban kerja.\n\nAda pertanyaan saat memakai template? Tulis di komentar atau kirim DM.\n\n#WorkloadAnalysis #TemplateWLA #HitungFTE #SDM #HRIndonesia #ORTUS #DecisionConfidence",
-    "status": "tahan",
-    "catatan": "Jangan tayang sebelum pemilik akun konfirmasi template WLA dan halaman unduh sudah siap dan link bio sudah diarahkan."
+    "caption": "Mengapa keputusan headcount sering salah arah?\n\nBukan karena niatnya keliru, tetapi karena dasarnya sering belum diukur. Ini 5 penyebab yang sering terjadi:\n\n1. Berangkat dari keluhan, bukan data\n2. Lembur dianggap bukti kurang orang\n3. Rata-rata menutupi ketimpangan\n4. Benchmark tanpa konteks\n5. Proses tidak efisien ikut ditambah orang\n\nKeputusan headcount yang berbasis beban kerja lebih mudah dijelaskan dan dipertanggungjawabkan. Mulai dari pengukuran, bukan perkiraan.\n\nDari kelima penyebab itu, mana yang paling sering Anda temui? Tulis nomornya di komentar.\n\nSimpan postingan ini, bagikan ke rekan HR dan keuangan Anda, dan ikuti @ortusworks.\n\n#WorkloadAnalysis #AnalisisBebanKerja #Headcount #SDM #HRIndonesia #ManajemenSDM #ORTUS",
+    "status": "menunggu",
+    "catatan": "Pengganti WLA Template (ditunda atas permintaan pengguna 30 Nov). Carousel headcount dari LinkedIn 14 Des, slide 1 dan 7 disesuaikan untuk Jumat."
   },
   {
     "tanggal": "2026-12-21",
